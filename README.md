@@ -22,6 +22,7 @@ environment with the packages in `requirements.txt` into `.venv/`. Each download
 ```
 .venv/bin/python -m src.lipread VIDEO [--beam N] [--device cpu|mps|cuda]
 .venv/bin/python -m src.crop VIDEO --debug sheet.png     # check the mouth crops
+.venv/bin/python -m pytest                               # run the tests
 ```
 
 - `--beam` sets the beam width, from 5 to 40. The default is 12.
