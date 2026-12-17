@@ -2,7 +2,7 @@
 
 ## What it does
 
-silentlips.py reads lips in a video file without using the audio. It prints the five most likely
+SilentLips reads lips in a video file without using the audio. It prints the five most likely
 transcripts from a pretrained visual speech model, best first.
 
 ## Setup
@@ -13,14 +13,16 @@ You need macOS or Linux, [uv](https://docs.astral.sh/uv/), curl and shasum. Then
 ./setup.sh
 ```
 
-This downloads about 2.3 GB into `runtime/`: the lipflow source at a pinned commit, the Auto-AVSR
-LRS3 checkpoint, the MediaPipe face landmarker and a Python 3.12 environment with pinned
-packages. Each download is checked against a SHA-256 checksum. Running it again skips finished steps.
+This downloads about 2.3 GB: the lipflow source at a pinned commit into `third_party/`, the
+Auto-AVSR LRS3 checkpoint and the MediaPipe face landmarker into `models/`, and a Python 3.12
+environment with the packages in `requirements.txt` into `.venv/`. Each download is checked against a SHA-256 checksum. Running it again skips finished steps.
 
 ## Usage
 
 ```
-runtime/.venv/bin/python silentlips.py VIDEO [--beam N] [--device cpu|mps|cuda]
+.venv/bin/python -m src.lipread VIDEO [--beam N] [--device cpu|mps|cuda]
+.venv/bin/python -m src.crop VIDEO --debug sheet.png     # check the mouth crops
+.venv/bin/python -m pytest                               # run the tests
 ```
 
 - `--beam` sets the beam width, from 5 to 40. The default is 12.
