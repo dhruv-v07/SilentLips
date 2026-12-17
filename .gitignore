@@ -1,5 +1,12 @@
-runtime/
+.venv/
 __pycache__/
+models/
+data/
+third_party/
+*.pth
+*.mp4
+*.npz
+.env
 .claude-flow/
 .swarm/
 ruvector.db
