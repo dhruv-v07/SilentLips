@@ -1,0 +1,7 @@
+# Pins from efekurucay/opensilence scripts/visual-runtime.sh (tested on Apple-silicon macOS).
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.10.0.84
+torch==2.15.0
+six==1.17.0
+pytest==9.1.1
