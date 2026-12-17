@@ -1,8 +1,8 @@
-# lipread
+# SilentLips
 
 ## What it does
 
-lipread.py reads lips in a video file without using the audio. It prints the five most likely
+silentlips.py reads lips in a video file without using the audio. It prints the five most likely
 transcripts from a pretrained visual speech model, best first.
 
 ## Setup
@@ -20,7 +20,7 @@ packages. Each download is checked against a SHA-256 checksum. Running it again 
 ## Usage
 
 ```
-runtime/.venv/bin/python lipread.py VIDEO [--beam N] [--device cpu|mps|cuda]
+runtime/.venv/bin/python silentlips.py VIDEO [--beam N] [--device cpu|mps|cuda]
 ```
 
 - `--beam` sets the beam width, from 5 to 40. The default is 12.

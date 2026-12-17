@@ -43,7 +43,7 @@ def main():
     if not 5 <= args.beam <= 40:
         parser.error("--beam must be 5-40")
     if not (ENGINE / "models" / "vsr" / "model.pth").is_file():
-        parser.exit(2, "lipread: run ./setup.sh first\n")
+        parser.exit(2, "silentlips: run ./setup.sh first\n")
 
     sys.path.insert(0, str(ENGINE))
     import cv2
@@ -68,7 +68,7 @@ def main():
             grays.append(gray)
             anchors.append(anchor)
     except ValueError as exc:
-        parser.exit(2, f"lipread: {exc}\n")
+        parser.exit(2, f"silentlips: {exc}\n")
     finally:
         tracker.close()
 
@@ -76,7 +76,7 @@ def main():
     print(f"{len(grays)} frames at {FPS} fps, face in {found}", file=sys.stderr)
     rois = mouth_rois(grays, anchors)  # (T, 96, 96) uint8, aligned to the mean face
     if rois is None or len(rois) < FPS // 2:
-        parser.exit(2, "lipread: no face found, or video under half a second\n")
+        parser.exit(2, "silentlips: no face found, or video under half a second\n")
 
     reader = LipReader(device=args.device, beam_size=args.beam, use_lm=False, personal=False)
     # beam_search drops duplicate texts, so ask for the whole beam and keep the first 5.

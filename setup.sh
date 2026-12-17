@@ -47,4 +47,4 @@ fetch "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_land
 uv pip install --only-binary ':all:' --python "$runtime/.venv/bin/python" "${wheels[@]}"
 
 PYTHONPATH="$engine" "$runtime/.venv/bin/python" -B -c 'from lipflow.face import FaceTracker; from lipflow.vsr import LipReader'
-echo "Ready. Run: runtime/.venv/bin/python lipread.py VIDEO"
+echo "Ready. Run: runtime/.venv/bin/python silentlips.py VIDEO"
