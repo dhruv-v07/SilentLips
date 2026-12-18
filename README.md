@@ -31,6 +31,15 @@ environment with the packages in `requirements.txt` into `.venv/`. Each download
 Output is uppercase with no punctuation. Use one speaker facing the camera, with the whole face
 in frame. Clips of 2 to 20 seconds work best, because the whole video is decoded as one sentence.
 
+To measure word error rate over a set of labelled clips:
+
+```
+.venv/bin/python -m src.evaluate MANIFEST.csv --split test --out results/NAME.json
+```
+
+The manifest is a CSV with the columns `clip_path, text, speaker, session, mode, split`. Case,
+punctuation and British or American spelling do not count as errors.
+
 ## How it works
 
 - Frames are resampled to 25 fps, the rate the model was trained on.
