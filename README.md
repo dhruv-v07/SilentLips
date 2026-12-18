@@ -40,6 +40,16 @@ To measure word error rate over a set of labelled clips:
 The manifest is a CSV with the columns `clip_path, text, speaker, session, mode, split`. Case,
 punctuation and British or American spelling do not count as errors.
 
+To record your own test clips, hold right Option while you mouth each sentence shown:
+
+```
+.venv/bin/python -m src.record --speaker NAME
+```
+
+On macOS, allow your terminal under Camera and Input Monitoring in System Settings > Privacy &
+Security, then reopen it. Clips go to `data/mine/`, which git ignores. Running it again carries on
+where you stopped.
+
 ## How it works
 
 - Frames are resampled to 25 fps, the rate the model was trained on.
