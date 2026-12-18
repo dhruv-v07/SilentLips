@@ -1,0 +1,2644 @@
+{
+  "manifest": "data/tal/manifest.csv",
+  "split": "test",
+  "settings": {
+    "beam": 12,
+    "device": "mps",
+    "mode": "silent"
+  },
+  "wer": 0.8413001912045889,
+  "per_speaker": {
+    "01fi": 0.9523809523809523,
+    "10me": 0.8397790055248618,
+    "18fo": 0.8333333333333334,
+    "27fs": 0.774869109947644,
+    "30me": 1.0319148936170213,
+    "32fe": 0.78125,
+    "38me": 0.5958549222797928,
+    "41me": 0.9047619047619048,
+    "48ms": 0.8526315789473684,
+    "61fs": 0.9035532994923858,
+    "75fe": 0.7894736842105263
+  },
+  "clips": 187,
+  "items": [
+    {
+      "clip_path": "data/tal/crops/01fi/029_xsil.npz",
+      "speaker": "01fi",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "once i started to write drums thinking that anaheim wasn't me formed a reading bowl",
+      "guesses": [
+        "once i started to write drums thinking that anaheim wasn't me formed a reading bowl",
+        "once i started to write drums thinking that anaheim wasn't being formed in rainbow",
+        "once i started to write drums thinking that anaheim wasn't me formed a rainbow",
+        "once i started to write drums and thinking that anaheim wasn't me formed a reading bowl",
+        "once i started to write drums and thinking that anaheim wasn't me formed a rainbow"
+      ],
+      "seconds": 1.12
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/030_xsil.npz",
+      "speaker": "01fi",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "and then ram who is the vision of war in iraq immediately beautifully gone",
+      "guesses": [
+        "and then ram who is the vision of war in iraq immediately beautifully gone",
+        "and then ramu is the vision of war in iraq immediately beautifully gone",
+        "and then ramble was the vision of war in iraq immediately beautifully gone",
+        "and that rainbow is the vision of war in iraq immediately beautifully gone",
+        "and then rambo is the vision of war in iraq immediately beautifully gone"
+      ],
+      "seconds": 0.49
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/031_xsil.npz",
+      "speaker": "01fi",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "and they say that i am a very high rounded hunch with this man that i am of his choice apparently me on the horizon",
+      "guesses": [
+        "and they say that i am a very high rounded hunch with this man that i am of his choice apparently me on the horizon",
+        "and they say that i am a very high rounded hunch with this man that i am of his choice apparently beyond the horizon",
+        "and they say that i am a very high rounded hunch with this man that i am of his choice about him and on the horizon",
+        "but they say that i'm a very high ground diet still with this man that i'm a very nice choice about keeping on the horizon",
+        "and they say that i'm a very high ground diet still with this man that i'm a very nice choice about keeping on the horizon"
+      ],
+      "seconds": 1.07
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/032_xsil.npz",
+      "speaker": "01fi",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "what are they great early collections i'm not like my recording work here",
+      "guesses": [
+        "what are they great early collections i'm not like my recording work here",
+        "what are they great early collections i'm not like my recording work",
+        "what are they great or like collections come on like my recording one day",
+        "one of the great early collections come on i'm gonna record it one day",
+        "what are they great early collections i'm on like my recording work here"
+      ],
+      "seconds": 0.63
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/033_xsil.npz",
+      "speaker": "01fi",
+      "reference": "people look but no one ever finds it",
+      "prediction": "yeah maybe i couldn't but whenever i finally said",
+      "guesses": [
+        "yeah maybe i couldn't but whenever i finally said",
+        "yeah maybe i couldn't but whenever i find it again",
+        "yeah maybe i couldn't but whenever i write it together",
+        "yeah maybe i couldn't but whenever i write it again",
+        "yeah maybe i couldn't but whenever i find a seat"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/034_xsil.npz",
+      "speaker": "01fi",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "now what am i asking for something am i going to decrease and if i can say he's going to ever embark on a phone at the end of the rainbow",
+      "guesses": [
+        "now what am i asking for something am i going to decrease and if i can say he's going to ever embark on a phone at the end of the rainbow",
+        "now what am i asking for something am i going to decrease and if i can say he's going to cover up on the unfold at the end of the rainbow",
+        "what am i hunting for something am i hunting trees and if i can say he's going to cover up hunting food at the end of the rainbow",
+        "now what am i hunting for something am i hunting trees and if i can say he's going to cover up hunting food at the end of the rainbow",
+        "what am i hunting for something am i hunting trees and if i can say he's going to cover up hunting foe at the end of the rainbow"
+      ],
+      "seconds": 1.1
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/035_xsil.npz",
+      "speaker": "01fi",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she energized you the difference that once you are all here",
+      "guesses": [
+        "she energized you the difference that once you are all here",
+        "she energized you the difference it was one calling",
+        "she energize you the difference that once you are all here",
+        "and she energized you the difference that once you are all here",
+        "she energized you the difference it was what you all hear"
+      ],
+      "seconds": 0.45
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/036_xsil.npz",
+      "speaker": "01fi",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "did you test me did you have any oily fat i thought",
+      "guesses": [
+        "did you test me did you have any oily fat i thought",
+        "did you test me did i have any oily fatty i thought",
+        "did you test me did you have any toilet if i had anything",
+        "did you test me did i have any toilet if i had anything",
+        "just don't touch me till i have any oil in right now i thought"
+      ],
+      "seconds": 0.42
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/037_sil.npz",
+      "speaker": "01fi",
+      "reference": "the birch canoe slid on the smooth planks",
+      "prediction": "the emergency holds till the smoke demand",
+      "guesses": [
+        "the emergency holds till the smoke demand",
+        "the emergency holds near the smoke of the mind",
+        "the emergency holds near the smallham knight",
+        "but i'm also going to hold still the smoke in my eyes",
+        "but i'm not sure who's seeing all this more than mine"
+      ],
+      "seconds": 0.41
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/038_sil.npz",
+      "speaker": "01fi",
+      "reference": "glue the sheet to the dark blue background",
+      "prediction": "do you think shelley's len came through my advice",
+      "guesses": [
+        "do you think shelley's len came through my advice",
+        "do you think shelley's len came to my advice",
+        "do you think shelley's lena came to my advice",
+        "do you think shelley's thinking i'm going to do my advice",
+        "i know that shelley's litter came through my device"
+      ],
+      "seconds": 0.38
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/039_sil.npz",
+      "speaker": "01fi",
+      "reference": "it's easy to tell the depth of a well",
+      "prediction": "yes it's going to tell them they've already",
+      "guesses": [
+        "yes it's going to tell them they've already",
+        "yes it's going to tell that i'm level one",
+        "yes it's going to tell them they've all been",
+        "yes it's going to tell him they've already",
+        "yes it's going to tell the gum level one"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/040_sil.npz",
+      "speaker": "01fi",
+      "reference": "these days a chicken leg is a rare dish",
+      "prediction": "these days such a nice rare occasion",
+      "guesses": [
+        "these days such a nice rare occasion",
+        "these days it's a nice rare occasion",
+        "these days are generalized rare occasions",
+        "these days i channelise the rare occasion",
+        "these days i channelize the rare occasions"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/041_sil.npz",
+      "speaker": "01fi",
+      "reference": "rice is often served in round bowls",
+      "prediction": "the rises of each other around the poles",
+      "guesses": [
+        "the rises of each other around the poles",
+        "the rises of internal around the poles",
+        "the rises of eternity round the poles",
+        "the rises of internal around the balls",
+        "the rises of eternity around the poles"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/042_sil.npz",
+      "speaker": "01fi",
+      "reference": "the juice of lemons makes fine punch",
+      "prediction": "and then jews have come into my defiant books",
+      "guesses": [
+        "and then jews have come into my defiant books",
+        "i think jews have come into my defiant books",
+        "do you think jews have happened to my good friend in march",
+        "do you think jews have come into my defiant books",
+        "do you think jews have happened to my defiant march"
+      ],
+      "seconds": 0.38
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/043_sil.npz",
+      "speaker": "01fi",
+      "reference": "the box was thrown beside the parked truck",
+      "prediction": "but then my a sweet moon may take them behind you",
+      "guesses": [
+        "but then my a sweet moon may take them behind you",
+        "but then my a sweet moon may take them behind you just",
+        "but they bear sweet moon because i think my eyes are just",
+        "but then my a sweet moon meets on the mind you just",
+        "but they might also want to moon beside them behind you just"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/044_sil.npz",
+      "speaker": "01fi",
+      "reference": "the hogs were fed chopped corn and garbage",
+      "prediction": "the arch will finish up to oracle commerce",
+      "guesses": [
+        "the arch will finish up to oracle commerce",
+        "the arch will finish up with oracle commerce",
+        "the arch will finish up with cornell commerce",
+        "the harsh one fella jumped to oil commerce",
+        "the harsh one fella jumped to oral commerce"
+      ],
+      "seconds": 0.41
+    },
+    {
+      "clip_path": "data/tal/crops/01fi/045_sil.npz",
+      "speaker": "01fi",
+      "reference": "four hours of steady work faced us",
+      "prediction": "four house seventy one of these gardens",
+      "guesses": [
+        "four house seventy one of these gardens",
+        "four house seven ninety one of these gardens",
+        "four house seventeen in one of his gardens",
+        "four house seven ninety one of his gardens",
+        "four ounce of a tiny one of his looks"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/10me/029_xsil.npz",
+      "speaker": "10me",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "western countries rambos of the day asks the muslim informal rambo",
+      "guesses": [
+        "western countries rambos of the day asks the muslim informal rambo",
+        "western australia's rainbow to the day ask the muslim informal rainbow",
+        "western australia's rainbow to the day asks the muslim informal rainbow",
+        "western australia's rainbows of the day ask the muslim informal rainbow",
+        "western australia's rainbows of the day asks the muslim informal rainbow"
+      ],
+      "seconds": 0.56
+    },
+    {
+      "clip_path": "data/tal/crops/10me/030_xsil.npz",
+      "speaker": "10me",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the rainbow is the feature of white light to make a perfect color",
+      "guesses": [
+        "the rainbow is the feature of white light to make a perfect color",
+        "the rainbow is the feature of red light to make a perfect color",
+        "the rainbow is the feature of red light to make a beautiful color",
+        "the rainbow is the feature of white light to make a beautiful color",
+        "the rainbow is the feature of red light to make perfect colors"
+      ],
+      "seconds": 0.47
+    },
+    {
+      "clip_path": "data/tal/crops/10me/031_xsil.npz",
+      "speaker": "10me",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "he has taken the job of an old round concert which made the aim of his newest marium called the grace",
+      "guesses": [
+        "he has taken the job of an old round concert which made the aim of his newest marium called the grace",
+        "he has taken the job of an old roundhouse which made the aim of his newest marium called the grace",
+        "he has taken the job of an old round conch which made the aim of his newest marium called the grace",
+        "he has taken the job of an old roundhouse which made the aim of his newest marium called the greats",
+        "he has taken the job of an old round concert which made the aim of his newest marium called the greats"
+      ],
+      "seconds": 0.74
+    },
+    {
+      "clip_path": "data/tal/crops/10me/032_xsil.npz",
+      "speaker": "10me",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "now it's according to nations and more and more of gold to one act",
+      "guesses": [
+        "now it's according to nations and more and more of gold to one act",
+        "now it's according to nations and a more difficult to one act",
+        "now it's according to nations and more and more of gold than one act",
+        "now it's according to nations and more and more of gold to one hand",
+        "now it's according to nations and more and more of gold than one has"
+      ],
+      "seconds": 0.49
+    },
+    {
+      "clip_path": "data/tal/crops/10me/033_xsil.npz",
+      "speaker": "10me",
+      "reference": "people look but no one ever finds it",
+      "prediction": "i'm going to go you want to fix it",
+      "guesses": [
+        "i'm going to go you want to fix it",
+        "i'm going to go go and fix it",
+        "i'm going to go you will fix it",
+        "i'm going to go you're ready for fixing",
+        "i'm going to go you have to fix it"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/10me/034_xsil.npz",
+      "speaker": "10me",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "what i might look for to make milk is rich it's fresh it's going to flip off the whole container for rainbow",
+      "guesses": [
+        "what i might look for to make milk is rich it's fresh it's going to flip off the whole container for rainbow",
+        "what i might look for to make milk is rich it's fresh it's going to flip off old and out of the rainbow",
+        "what i might look for to make milk is rich it's fresh it's going to flip off the whole container for ram milk",
+        "what i might look for to make milk is rich it's fresh it's going to flip off and hold it out of the rainbow",
+        "what i might look for to make milk is rich it's fresh it's going to flip off and hold it out of your rainbow"
+      ],
+      "seconds": 0.71
+    },
+    {
+      "clip_path": "data/tal/crops/10me/035_xsil.npz",
+      "speaker": "10me",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she had her doctor's degree she was working all day",
+      "guesses": [
+        "she had her doctor's degree she was working all day",
+        "she had to go to a crazy world warning all day",
+        "she had a daughter who's already worked with all day",
+        "she had to go to a greasy world warner called her",
+        "she had to go to the greasy world war ii all day"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/10me/036_xsil.npz",
+      "speaker": "10me",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "or as men and the lord recognize that",
+      "guesses": [
+        "or as men and the lord recognize that",
+        "or as men and the lord ran like that",
+        "or it's mean to have the lord recognize that",
+        "or it's me and the lord recognize that",
+        "or let's meet and the lord recognize that"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/10me/037_sil.npz",
+      "speaker": "10me",
+      "reference": "see the cat glaring at the scared mouse",
+      "prediction": "seeing that glaring at the same mouse",
+      "guesses": [
+        "seeing that glaring at the same mouse",
+        "seeing the end layering on the same mouse",
+        "seeing that i could carry on the same mouse",
+        "seeing the end layering at the same mouth",
+        "seeing the end layering at the same mouse"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/10me/038_sil.npz",
+      "speaker": "10me",
+      "reference": "there are more than two factors here",
+      "prediction": "for more than two factors today",
+      "guesses": [
+        "for more than two factors today",
+        "for more than two factors to come",
+        "there are more than two factors today",
+        "for more than two finals to come",
+        "for more than two factors time"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/10me/039_sil.npz",
+      "speaker": "10me",
+      "reference": "the hat brim was wide and too droopy",
+      "prediction": "i prep with wax too for me",
+      "guesses": [
+        "i prep with wax too for me",
+        "i prepped wagon too for me",
+        "i am pumped with wax too for me",
+        "i prepped wax too for me",
+        "i am prepped wagon too for me"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/10me/040_sil.npz",
+      "speaker": "10me",
+      "reference": "the lawyer tried to lose his case",
+      "prediction": "you know address those success",
+      "guesses": [
+        "you know address those success",
+        "you know address your success",
+        "you know address new success",
+        "to address those success",
+        "so address your success"
+      ],
+      "seconds": 0.26
+    },
+    {
+      "clip_path": "data/tal/crops/10me/041_sil.npz",
+      "speaker": "10me",
+      "reference": "the grass curled around the fence post",
+      "prediction": "who has dogs renovates most",
+      "guesses": [
+        "who has dogs renovates most",
+        "who has turned relevance most",
+        "who has dogs relevance most",
+        "who has turned renovated most",
+        "who has done the relevance most"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/10me/042_sil.npz",
+      "speaker": "10me",
+      "reference": "cut the pie into large parts",
+      "prediction": "turn it back and charge months",
+      "guesses": [
+        "turn it back and charge months",
+        "turn back and charge months",
+        "turn them back and charge months",
+        "turn him back and charge months",
+        "turn it back and charge buttons"
+      ],
+      "seconds": 0.25
+    },
+    {
+      "clip_path": "data/tal/crops/10me/043_sil.npz",
+      "speaker": "10me",
+      "reference": "men strive but seldom get rich",
+      "prediction": "man's trial by telling me i wish",
+      "guesses": [
+        "man's trial by telling me i wish",
+        "man's grave but telling me i wish",
+        "man's triumph but telling me i wish",
+        "men's triumph be telling me i wish",
+        "man's triumph be telling me i wish"
+      ],
+      "seconds": 0.29
+    },
+    {
+      "clip_path": "data/tal/crops/10me/044_sil.npz",
+      "speaker": "10me",
+      "reference": "always close the barn door tight",
+      "prediction": "always close to the mind all day",
+      "guesses": [
+        "always close to the mind all day",
+        "always slow to the mind all day",
+        "always close to mind all day",
+        "always close to my heart all day",
+        "always slows the mind all day"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/10me/045_sil.npz",
+      "speaker": "10me",
+      "reference": "he lay prone and hardly moved a limb",
+      "prediction": "the name goes on i move the name",
+      "guesses": [
+        "the name goes on i move the name",
+        "and the name goes and i move the name",
+        "but the name goes on i move the name",
+        "the dam rolls and i move the dam",
+        "dam rolls and i move the dam"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/035_xsil.npz",
+      "speaker": "18fo",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "the quantitarians cried his grandma up to the air and they had an impressionable farm and grandma",
+      "guesses": [
+        "the quantitarians cried his grandma up to the air and they had an impressionable farm and grandma",
+        "the quantitarians cried his grandma up to the air and they had an impressionable farm a grandma",
+        "the quantitarians tried his grandma up to the air and they had an impressionable farm and grandma",
+        "the quantitarians cried his grandma up to the air and they had an impressionable farmy grandma",
+        "go on derek's crying his grandma ups on the air and they had an impressionable farm a grandma"
+      ],
+      "seconds": 0.68
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/036_xsil.npz",
+      "speaker": "18fo",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "okay mercury is looking fresh under the white light to make beautiful color",
+      "guesses": [
+        "okay mercury is looking fresh under the white light to make beautiful color",
+        "okay mercury is looking fresh under the white light to make the beautiful color",
+        "okay mercury is looking fresh under the white light to make the beauty of all the color",
+        "okay i'm curious to know if i should have won i need to make a beautiful color",
+        "okay mercury is looking fresh under the red light to make the beautiful color"
+      ],
+      "seconds": 0.58
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/037_xsil.npz",
+      "speaker": "18fo",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "is it in the shape of a long round heart which is my name very strange poems on the horizon",
+      "guesses": [
+        "is it in the shape of a long round heart which is my name very strange poems on the horizon",
+        "is it in the shape of a long round heart which is my name very stressed behind me on the horizon",
+        "is it in the shape of a long round heart which is my name very strange poems on the grass",
+        "is it in the shape of a long round heart which is my name very distrust behind me on the horizon",
+        "is it in the shape of a long crown heart which is my name very strange poems on the horizon"
+      ],
+      "seconds": 0.7
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/038_xsil.npz",
+      "speaker": "18fo",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "now it is in the third introduction a bully might have turned in one end",
+      "guesses": [
+        "now it is in the third introduction a bully might have turned in one end",
+        "now it is in the third introduction a bully may have turned in one end",
+        "now it is in the third introduction a book that might have turned in one end",
+        "now at least in the third introduction a bully might have turned in one end",
+        "now it is the third introduction a book that might have turned in one end"
+      ],
+      "seconds": 0.47
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/039_xsil.npz",
+      "speaker": "18fo",
+      "reference": "people look but no one ever finds it",
+      "prediction": "maybe a third but you would never find it",
+      "guesses": [
+        "maybe a third but you would never find it",
+        "maybe a third but you would never have asked it",
+        "maybe a third but you would never have guessed it",
+        "maybe third but you would never find it",
+        "maybe a third but you will never find it"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/040_xsil.npz",
+      "speaker": "18fo",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "why are miles for w p r country as far as land they'll cover the part of earth in the art of november",
+      "guesses": [
+        "why are miles for w p r country as far as land they'll cover the part of earth in the art of november",
+        "why are miles for w p r country as far as land they'll cover the bar of gold in the art of november",
+        "why are miles for w p r country as far as land they'll cover the mark of gold in the art of november",
+        "why are miles for w p r country as far as land they'll cover the part of gold in the art of november",
+        "why are miles for w p r country as far as land they'll cover the ball of gold in the art of november"
+      ],
+      "seconds": 0.79
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/041_xsil.npz",
+      "speaker": "18fo",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she's good at her talks using your physical watch while you're on there",
+      "guesses": [
+        "she's good at her talks using your physical watch while you're on there",
+        "she's good at her talks using your physical watch while you're on the air",
+        "she's good at her talks using your physical watch while you're all there",
+        "she's good at her talks using your physical watch while you're calling her",
+        "she's going to ask her daughter to do a little physical question while you're on there"
+      ],
+      "seconds": 0.46
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/042_xsil.npz",
+      "speaker": "18fo",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "don't cause me to die you only cry like that",
+      "guesses": [
+        "don't cause me to die you only cry like that",
+        "don't cause me to die you only cried like that",
+        "don't cost me your car you only cry like that",
+        "don't cause me to guard you on the ground like that",
+        "don't cause me to die i know that you got it like that"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/043_sil.npz",
+      "speaker": "18fo",
+      "reference": "the coffee stand is too high for the couch",
+      "prediction": "with your obvious gun did you cry for your house",
+      "guesses": [
+        "with your obvious gun did you cry for your house",
+        "with an obvious gun did you cry for your house",
+        "with your obvious gun did you cry for your couch",
+        "with your obvious gun did you cry for your coat",
+        "when the coffee is done did you cry for your couch"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/044_sil.npz",
+      "speaker": "18fo",
+      "reference": "the urge to write short stories is rare",
+      "prediction": "they are struck short stories and strong",
+      "guesses": [
+        "they are struck short stories and strong",
+        "and i are struck short stories and strong",
+        "they are struck short story and said strong",
+        "and i are struck short story and said strong",
+        "and i are struck short circuits and strong"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/045_sil.npz",
+      "speaker": "18fo",
+      "reference": "the pencils have all been used",
+      "prediction": "the bad signals have gone being used",
+      "guesses": [
+        "the bad signals have gone being used",
+        "your bad signals have gone being used",
+        "when the bad signals have gone being used",
+        "the bad signals have all been used",
+        "but the bad signals have gone being used"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/046_sil.npz",
+      "speaker": "18fo",
+      "reference": "the pirates seized the crew of the lost ship",
+      "prediction": "pirates into their country",
+      "guesses": [
+        "pirates into their country",
+        "the pirates into their country",
+        "pirates is the truth of their culture",
+        "the pirates into their culture",
+        "pirates is the truth of their nature"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/047_sil.npz",
+      "speaker": "18fo",
+      "reference": "we tried to replace the coin but failed",
+      "prediction": "when you're here because i know you'll be fat",
+      "guesses": [
+        "when you're here because i know you'll be fat",
+        "when you're here because i know it'll be fat",
+        "when you're here because i know it will prevail",
+        "when you're here because i know it will be fat",
+        "when you're here because i know it will be vague"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/048_sil.npz",
+      "speaker": "18fo",
+      "reference": "she sewed the torn coat quite neatly",
+      "prediction": "just change over to your new ideas",
+      "guesses": [
+        "just change over to your new ideas",
+        "just change over your new ideas",
+        "just change over to your in your twenties",
+        "just change over the longer your twenties",
+        "just change over new york during the twenties"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/049_sil.npz",
+      "speaker": "18fo",
+      "reference": "the sofa cushion is red and of light weight",
+      "prediction": "let's go violation and construct it for nine weeks",
+      "guesses": [
+        "let's go violation and construct it for nine weeks",
+        "let's go violation constructing the v eight weeks",
+        "let's go violation instructor for nine weeks",
+        "there's no violation of constructing the v eight weeks",
+        "let's go violation and construct a different kind of ways"
+      ],
+      "seconds": 0.43
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/050_sil.npz",
+      "speaker": "18fo",
+      "reference": "the jacket hung on the back of the wide chair",
+      "prediction": "a jacket on on the back of the white jacket",
+      "guesses": [
+        "a jacket on on the back of the white jacket",
+        "a jacket on the back of the white jacket",
+        "a giant gun on the back of the white chair",
+        "a shocking knock on the back of the white chair",
+        "a jacket on on the back of the white jack"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/18fo/051_sil.npz",
+      "speaker": "18fo",
+      "reference": "at that high level the air is pure",
+      "prediction": "and then not everything harrisburg",
+      "guesses": [
+        "and then not everything harrisburg",
+        "i thought not everything harrisburg",
+        "and then not ever in the hairspray",
+        "and then not ever in the air spur",
+        "and then not everything hairspray"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/029_xsil.npz",
+      "speaker": "27fs",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "when the treachery dropped in the air the clutter pressed before my rainbow",
+      "guesses": [
+        "when the treachery dropped in the air the clutter pressed before my rainbow",
+        "when did the treasury drop into the under the glider breast perform a rainbow",
+        "when the treachery dropped in the air the clutter pressed before me rainbow",
+        "when did the treasury drop into the under the glider breast before my rainbow",
+        "when the treachery told me that the end of the glider was before my rainbow"
+      ],
+      "seconds": 0.58
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/030_xsil.npz",
+      "speaker": "27fs",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the rainbow is the feature of one light many beautiful color",
+      "guesses": [
+        "the rainbow is the feature of one light many beautiful color",
+        "the rainbow is the feature of one light many beautiful color",
+        "three modesty feature of one light many beautiful color",
+        "three moons the feature of one light many beautiful color",
+        "the rainbow is the feature of one light many beautiful colors"
+      ],
+      "seconds": 0.43
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/031_xsil.npz",
+      "speaker": "27fs",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "then the things like the dream of a low round hush within the mile that is puffed so i can barely bear that right",
+      "guesses": [
+        "then the things like the dream of a low round hush within the mile that is puffed so i can barely bear that right",
+        "then the things like the dream of a low round hunch within the mile that is puffed so i can barely bear that right",
+        "then the things like the dream of a low round hunch within the mile that is puffed so i can barely be heard that right",
+        "and i think it's like the dream of a low round hush within the mile that is puffed so i can barely bear that right",
+        "and i think it's like the dream of a low round hush within the mile that is puffed so i can barely be heard that right"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/032_xsil.npz",
+      "speaker": "27fs",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "thousand year old son hunted a boy that murdered only one hand",
+      "guesses": [
+        "thousand year old son hunted a boy that murdered only one hand",
+        "thousand year old son hundreds and a boy that murdered only one hand",
+        "thousand year old son enters the ball and burr of gold in one hand",
+        "thousand year old saliva the boy that murdered you in one hand",
+        "thousand year old saliva the boy that murdered you only one hand"
+      ],
+      "seconds": 0.45
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/033_xsil.npz",
+      "speaker": "27fs",
+      "reference": "people look but no one ever finds it",
+      "prediction": "people are going every friday",
+      "guesses": [
+        "people are going every friday",
+        "people are going to be going every friday",
+        "people are human knowing of the finding",
+        "people are going to be going even further",
+        "some people are going to be going every friday"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/034_xsil.npz",
+      "speaker": "27fs",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "one by third of all i'm there because it triggers all the validity and third form of the whole thing of the rainbow",
+      "guesses": [
+        "one by third of all i'm there because it triggers all the validity and third form of the whole thing of the rainbow",
+        "one by third of all i'm there because it triggers all the validity and third of all you're holding the end of the rainbow",
+        "one by third of all i'm there because it triggers all the validity and third form of the whole thing of the right bone",
+        "one by third of all i'm there because it triggers all the validity and third form of the whole thing of the right bow",
+        "one by third of all i'm there because it triggers all the validity and third form of the whole thing of the right"
+      ],
+      "seconds": 0.7
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/035_xsil.npz",
+      "speaker": "27fs",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she has her daughter's career in this watermark start here",
+      "guesses": [
+        "she has her daughter's career in this watermark start here",
+        "she has her daughter's career in this watermark song here",
+        "she has her daughter's career with this watermark start here",
+        "she has her daughter's career with this watermark song here",
+        "she has her daughter's career in this watermark star here"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/036_xsil.npz",
+      "speaker": "27fs",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "don't let me give you any violate that",
+      "guesses": [
+        "don't let me give you any violate that",
+        "so don't let me give you any violate that",
+        "don't let me give it you any violate that",
+        "don't let me give it away if i allow that",
+        "don't let me give you any violet on that"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/037_sil.npz",
+      "speaker": "27fs",
+      "reference": "the map had an x that meant nothing",
+      "prediction": "the mind has the mind nothing",
+      "guesses": [
+        "the mind has the mind nothing",
+        "that my mind has the mind nothing",
+        "nothing my mind can ask the man nothing",
+        "the my mind has the mind nothing",
+        "that my mind has the man nothing"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/038_sil.npz",
+      "speaker": "27fs",
+      "reference": "whitings are small fish caught in nets",
+      "prediction": "what is your professional gland",
+      "guesses": [
+        "what is your professional gland",
+        "so what is your professional gland",
+        "what is your professional class",
+        "so what is your professional class",
+        "what is the professional class"
+      ],
+      "seconds": 0.27
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/039_sil.npz",
+      "speaker": "27fs",
+      "reference": "some ads serve to cheat buyers",
+      "prediction": "somebody deserves just much",
+      "guesses": [
+        "somebody deserves just much",
+        "some i deserve to drink much",
+        "some i served just much",
+        "some i deserve to just smile",
+        "some might serve to just much"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/040_sil.npz",
+      "speaker": "27fs",
+      "reference": "jerk the rope and the bell rings weakly",
+      "prediction": "a shutter will make the mouth feel quickly",
+      "guesses": [
+        "a shutter will make the mouth feel quickly",
+        "a shutter will make the mouth feel weak",
+        "a shutter will make them out really quickly",
+        "he shudder roaming them out really quickly",
+        "and shudder roaming them out really quickly"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/041_sil.npz",
+      "speaker": "27fs",
+      "reference": "a waxed floor makes us lose balance",
+      "prediction": "wax folk makes a little smile",
+      "guesses": [
+        "wax folk makes a little smile",
+        "wax folk makes a third pallet",
+        "why does folk make a little smile",
+        "wax folk makes a third ballot",
+        "wax folk makes a third ballad"
+      ],
+      "seconds": 0.38
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/042_sil.npz",
+      "speaker": "27fs",
+      "reference": "madam this is the best brand of corn",
+      "prediction": "madam this is being made of course",
+      "guesses": [
+        "madam this is being made of course",
+        "madam this is being made of noise",
+        "madam this is being made of gold",
+        "madam this is being made of choice",
+        "madam this has been made of course"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/043_sil.npz",
+      "speaker": "27fs",
+      "reference": "on the islands the sea breeze is soft and mild",
+      "prediction": "they are on the island they need to breathe soft and mild",
+      "guesses": [
+        "they are on the island they need to breathe soft and mild",
+        "they are on the island they need to bring the soft empire",
+        "they're on the island they need to breathe soft and mild",
+        "they're on the island they need to bring the soft empire",
+        "they are on the island they need to bring the soft empires"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/044_sil.npz",
+      "speaker": "27fs",
+      "reference": "the play began as soon as we sat down",
+      "prediction": "the meeting began to turn we sat down",
+      "guesses": [
+        "the meeting began to turn we sat down",
+        "the minute began to turn we sat down",
+        "the meeting began in turn we sat down",
+        "the meeting began to turn when he sat down",
+        "the meeting began we sat down"
+      ],
+      "seconds": 0.26
+    },
+    {
+      "clip_path": "data/tal/crops/27fs/045_sil.npz",
+      "speaker": "27fs",
+      "reference": "this will lead the world to more sound and fury",
+      "prediction": "this one either was pointed out involving",
+      "guesses": [
+        "this one either was pointed out involving",
+        "this one either was more sounding fluid",
+        "this one either was more sounding flurry",
+        "and this one either was pointed out involving",
+        "this one either was more sounding fluent"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/30me/028_xsil.npz",
+      "speaker": "30me",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "what is it joining us with the group that's needed can you just put them in for me with me",
+      "guesses": [
+        "what is it joining us with the group that's needed can you just put them in for me with me",
+        "what is it joining us with the group that's in the nineties to put them in format one more",
+        "what is it joining us with the group that's in the nineties to put them in a form of rhythm",
+        "what is it joining us with the group that's in the nineties to put them in the form of one model",
+        "what is it joining us with the group that's in the nineties to put them in the form of one brother"
+      ],
+      "seconds": 0.71
+    },
+    {
+      "clip_path": "data/tal/crops/30me/029_xsil.npz",
+      "speaker": "30me",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "now what i'm going to do is i'm going to move there",
+      "guesses": [
+        "now what i'm going to do is i'm going to move there",
+        "now what i'm doing is very weird i'm not moving",
+        "now what i'm going to do is i'm going to move on",
+        "now what i'm going to do is i'm going to move here",
+        "now what i'm going to do is i'm going to move"
+      ],
+      "seconds": 0.42
+    },
+    {
+      "clip_path": "data/tal/crops/30me/030_xsil.npz",
+      "speaker": "30me",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "i can see that some of you waste my time trying to quit smoking but don't quit",
+      "guesses": [
+        "i can see that some of you waste my time trying to quit smoking but don't quit",
+        "i can see that some of you waste my time trying to quit smoking but you know what",
+        "i can see that some of you waste my time trying to quit smoking but you don't know what else",
+        "i can see that some of you waste my time trying to quit smoking but you know what else",
+        "i can see that some of you waste my time not doing small things but don't know what else"
+      ],
+      "seconds": 0.66
+    },
+    {
+      "clip_path": "data/tal/crops/30me/031_xsil.npz",
+      "speaker": "30me",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "now the soul is more and more of all angry",
+      "guesses": [
+        "now the soul is more and more of all angry",
+        "and now the soul is more and more of all angry",
+        "now the soul is more and more of all that oriented",
+        "and now the soul is more and more of all that oriented",
+        "now there's a whole lot more and more of all that going on"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/30me/032_xsil.npz",
+      "speaker": "30me",
+      "reference": "people look but no one ever finds it",
+      "prediction": "my mother my twin friends",
+      "guesses": [
+        "my mother my twin friends",
+        "this memory from the twenty first",
+        "my brother my twin friends",
+        "this memory from my twenty first",
+        "this member from the twenty first"
+      ],
+      "seconds": 0.26
+    },
+    {
+      "clip_path": "data/tal/crops/30me/033_xsil.npz",
+      "speaker": "30me",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "what i'm going to do is i'm going to be going to switch the device to this little free mode and then rebo",
+      "guesses": [
+        "what i'm going to do is i'm going to be going to switch the device to this little free mode and then rebo",
+        "what i'm going to do is i'm going to be going to switch the device to this little free mode and then remo",
+        "what i'm going to do is i'm going to be going to switch the device to this little free mode on the three mode",
+        "what i'm not going to do is i'm going to be going to switch the device to this little free mode and then rebo",
+        "what i'm not going to do is i'm going to be going to switch the device to this little free mode on the three mode"
+      ],
+      "seconds": 0.76
+    },
+    {
+      "clip_path": "data/tal/crops/30me/034_xsil.npz",
+      "speaker": "30me",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "i don't remember what world war two",
+      "guesses": [
+        "i don't remember what world war two",
+        "i don't know what the world will know",
+        "and i don't remember what world war two",
+        "and i don't know what the world will know",
+        "i don't remember what the world was going on"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/30me/035_xsil.npz",
+      "speaker": "30me",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "doesn't worry about anyone worry about anything",
+      "guesses": [
+        "doesn't worry about anyone worry about anything",
+        "didn't worry about that quite worry about anything",
+        "didn't worry about getting quite worried about anything",
+        "doesn't worry about getting quite worried about anything",
+        "doesn't worry about that quite worry about anything"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/30me/036_sil.npz",
+      "speaker": "30me",
+      "reference": "carry the pail to the wall and spill it there",
+      "prediction": "this is what my old world i must say",
+      "guesses": [
+        "this is what my old world i must say",
+        "that's what my old world i must say",
+        "that's what my whole world i must say",
+        "that's what my whole world has been saying",
+        "this is what my whole world has been saying"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/30me/037_sil.npz",
+      "speaker": "30me",
+      "reference": "the train brought our hero to the big town",
+      "prediction": "drink more than a meal",
+      "guesses": [
+        "drink more than a meal",
+        "drink more than three or something now",
+        "drink more than three or some tea",
+        "it's really boring to me",
+        "it's really boring to be here"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/30me/038_sil.npz",
+      "speaker": "30me",
+      "reference": "we are sure that one war is enough",
+      "prediction": "pretty sure that we were on this stuff",
+      "guesses": [
+        "pretty sure that we were on this stuff",
+        "pretty sure that we will save",
+        "pretty sure that we were this love",
+        "pretty sure that we were going to save",
+        "pretty sure that we were all safe"
+      ],
+      "seconds": 0.29
+    },
+    {
+      "clip_path": "data/tal/crops/30me/039_sil.npz",
+      "speaker": "30me",
+      "reference": "gray paint stretched for miles around",
+      "prediction": "one of my strengths for me is so close",
+      "guesses": [
+        "one of my strengths for me is so close",
+        "one minus ones for me too close",
+        "wait a minute twice for me to do those",
+        "one month's rest for me is so close",
+        "one man's grace from me is so close"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/30me/040_sil.npz",
+      "speaker": "30me",
+      "reference": "the rude laugh filled the empty room",
+      "prediction": "a single point of feeling in the empty room",
+      "guesses": [
+        "a single point of feeling in the empty room",
+        "and a single point of feeling in the empty room",
+        "and a single point of feeling in my womb",
+        "and a single point of feeling in a empty room",
+        "it's a single point of feeling in the empty room"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/30me/041_sil.npz",
+      "speaker": "30me",
+      "reference": "high seats are best for football fans",
+      "prediction": "he has to send a message from from both of us",
+      "guesses": [
+        "he has to send a message from from both of us",
+        "he has to send a piece of room for more face",
+        "i asked the same amount of hope for both of us",
+        "he has to send a piece of room for both of us",
+        "he has to send a piece of home for both of us"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/30me/042_sil.npz",
+      "speaker": "30me",
+      "reference": "tea served from the brown jug is tasty",
+      "prediction": "it does not remember all the details in",
+      "guesses": [
+        "it does not remember all the details in",
+        "it does not remember all the details in it",
+        "it does not remember all that it is easy",
+        "it's hard to remember all that it is easy",
+        "it is hard to remember all the details in"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/30me/043_sil.npz",
+      "speaker": "30me",
+      "reference": "a dash of pepper spoils beef stew",
+      "prediction": "and his mum is more than me too",
+      "guesses": [
+        "and his mum is more than me too",
+        "and his mum is more than me",
+        "and his mum is more than me of two",
+        "i guess my means more than to me",
+        "and his mum is more than me for you"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/30me/044_sil.npz",
+      "speaker": "30me",
+      "reference": "a zestful food is the hot cross bun",
+      "prediction": "like i said the food is harder than mine",
+      "guesses": [
+        "like i said the food is harder than mine",
+        "like i said for a few weeks all her is mine",
+        "like i said for a few weeks all her is bad",
+        "like i said it's for a few weeks longer than mine",
+        "like i said it's full it's harder than mine"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/029_xsil.npz",
+      "speaker": "32fe",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "when god took his white troops in the air they had in the muslim and former grandmother",
+      "guesses": [
+        "when god took his white troops in the air they had in the muslim and former grandmother",
+        "when god took his white troops in the air they had in the muslim and former grandma",
+        "when god took his restrooms in the air they had in the muslim and former ram",
+        "when god took his white troops in the air they asked the muslim informal rainbow",
+        "when god took his white troops in the air they asked the muslim informal ram"
+      ],
+      "seconds": 0.66
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/030_xsil.npz",
+      "speaker": "32fe",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the rainbow his conviction of well made him through full colors",
+      "guesses": [
+        "the rainbow his conviction of well made him through full colors",
+        "the rainbow his conviction of well made him through full color",
+        "the rainbow insolvation of well made him through full colors",
+        "the rainbow insolveation of well made him through full colors",
+        "the rainbow insulation of well made him through full colors"
+      ],
+      "seconds": 0.5
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/031_xsil.npz",
+      "speaker": "32fe",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "they take the shame of it all real girls to whisper the hum of god into a palm there was",
+      "guesses": [
+        "they take the shame of it all real girls to whisper the hum of god into a palm there was",
+        "they take the shame of it all real girls who whisper the hum of god into us the malcolms there was",
+        "they say the shame of a real girl to whisper in the arm of god into the malcolm's throat was",
+        "they say the shame of a real girl to whisper in the arm of god into the malcolm's third one",
+        "they take the shame of it all real girls to whisper the hum of god into the malcolm's throat"
+      ],
+      "seconds": 0.77
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/032_xsil.npz",
+      "speaker": "32fe",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "that was according to his morning birth of gold and what",
+      "guesses": [
+        "that was according to his morning birth of gold and what",
+        "that was according to lynch a mole of gold a wallet",
+        "that was according to lynch molly mold of gold a wallet",
+        "that was according to lynch molly mold of gold a wallet",
+        "that was according to lynch mourning mold of gold and wallet"
+      ],
+      "seconds": 0.53
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/033_xsil.npz",
+      "speaker": "32fe",
+      "reference": "people look but no one ever finds it",
+      "prediction": "people look but you know what if you find",
+      "guesses": [
+        "people look but you know what if you find",
+        "people look but you know what if they find",
+        "people look but you know what if you find it",
+        "people look but you know what have you find",
+        "people look but you know what if they find it"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/034_xsil.npz",
+      "speaker": "32fe",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "where bow the surface on the mute is which his face is looking for the ball of node and the hand of the rainbow",
+      "guesses": [
+        "where bow the surface on the mute is which his face is looking for the ball of node and the hand of the rainbow",
+        "where bow the surface on the mute is which his face is looking for the ball of node and the end of the rainbow",
+        "where a pound surfaced on them cute and he switched his fist is looking for them all of you and the hand of the rainbow",
+        "where a pound surfaced on them cute and he switched his fist is looking for them all of you in the hand of the rainbow",
+        "where a pound surfaced on them cute and switched to his fist is looking for them all of you the hand of the rainbow"
+      ],
+      "seconds": 0.81
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/035_xsil.npz",
+      "speaker": "32fe",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "jack soon to hear the words were o k",
+      "guesses": [
+        "jack soon to hear the words were o k",
+        "jack used to hear the words were o k",
+        "jack choose to hear the words were o k",
+        "jack soon to hear his words were o k",
+        "jack soon to hear this word o k"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/036_xsil.npz",
+      "speaker": "32fe",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "don't look to me now in a quiet way like that",
+      "guesses": [
+        "don't look to me now in a quiet way like that",
+        "don't look to me in the area quiet man like that",
+        "don't look to me now in a white bag like that",
+        "don't look to me now a quiet man like that",
+        "don't look to me now in a white man like that"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/037_sil.npz",
+      "speaker": "32fe",
+      "reference": "soak the cloth and drown the sharp odor",
+      "prediction": "soak the colon throughout the germ oak",
+      "guesses": [
+        "soak the colon throughout the germ oak",
+        "soak the colon throughout the germ o",
+        "soaking the colon throughout the germ oak",
+        "soak the colt and surround the germ oak",
+        "soak the cole and dried the germ oak"
+      ],
+      "seconds": 0.42
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/038_sil.npz",
+      "speaker": "32fe",
+      "reference": "the shelves were bare of both jam or crackers",
+      "prediction": "the shelves were pam on those pam hole cracks",
+      "guesses": [
+        "the shelves were pam on those pam hole cracks",
+        "the shelves were pam on those pam horse",
+        "the gloves were pam on those pam hole cracks",
+        "the shelves were pam on those pam horses",
+        "the shelves were pam on those pam hole crackers"
+      ],
+      "seconds": 0.46
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/039_sil.npz",
+      "speaker": "32fe",
+      "reference": "a joy to every child is the swan boat",
+      "prediction": "a joy to love a child is a sore bone",
+      "guesses": [
+        "a joy to love a child is a sore bone",
+        "a joy to love a child is in sore mode",
+        "a joy to love a child is the sore bone",
+        "a joy to love the child is the sore bone",
+        "a joy to love a child is the swarm"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/040_sil.npz",
+      "speaker": "32fe",
+      "reference": "all sat frozen and watched the screen",
+      "prediction": "old telephones could come worse to the screen",
+      "guesses": [
+        "old telephones could come worse to the screen",
+        "old telephones could come worse than the screen",
+        "old cell phones could come worse to the screen",
+        "old telephones could come worse on the screen",
+        "old lady felt worse to the screen"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/041_sil.npz",
+      "speaker": "32fe",
+      "reference": "ii cloud of dust stung his tender eyes",
+      "prediction": "me i i don't know if you guys consider it dead",
+      "guesses": [
+        "me i i don't know if you guys consider it dead",
+        "hey i i don't know if you guys consider it dead",
+        "me hi i don't know if you guys consider it dead",
+        "me i i don't know if you guys consider it dead eyes",
+        "me hi i don't know if you guys consider it dead eyes"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/042_sil.npz",
+      "speaker": "32fe",
+      "reference": "to reach the end he needs much courage",
+      "prediction": "to reach that courage",
+      "guesses": [
+        "to reach that courage",
+        "which can encourage",
+        "to reach the end courage",
+        "you wish to gain courage",
+        "to reach the ending courage"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/043_sil.npz",
+      "speaker": "32fe",
+      "reference": "shape the clay gently into block form",
+      "prediction": "chop that i need chin",
+      "guesses": [
+        "chop that i need chin",
+        "jam that i need to night with your phone",
+        "chop the canadian cheese with your food",
+        "jam that i need to night with your fuel",
+        "chop that i need chin it with your fuel"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/044_sil.npz",
+      "speaker": "32fe",
+      "reference": "the ridge on a smooth surface is a bump or flaw",
+      "prediction": "the red shortest mood visited mumbo",
+      "guesses": [
+        "the red shortest mood visited mumbo",
+        "the red shortest mood visited my beautiful",
+        "the red shortest mood visited mumbo flow",
+        "the wet shortest mood visiting mumbo",
+        "the wet shortest mood was set in mumbo"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/32fe/045_sil.npz",
+      "speaker": "32fe",
+      "reference": "hedge apples may stain your hands green",
+      "prediction": "and scream on my window and scream",
+      "guesses": [
+        "and scream on my window and scream",
+        "i scream on my window and scream",
+        "i screamed my window and screamed",
+        "i squeam on my window and scream",
+        "i screamed my sister into"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/38me/029_xsil.npz",
+      "speaker": "38me",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "when sunlight strikes free troops they they act like a moslem informal rainbow",
+      "guesses": [
+        "when sunlight strikes free troops they they act like a moslem informal rainbow",
+        "when sunlight strikes free troops they they act like a moslem a former rainbow",
+        "when sunlight strikes free troops they they act like a moslem a firm or a ball",
+        "when sunlight strikes free troops they they act like a moslem a firm or rainbow",
+        "when sunlight strikes rain drops in the air they act like a moslem informal rainbow"
+      ],
+      "seconds": 0.63
+    },
+    {
+      "clip_path": "data/tal/crops/38me/030_xsil.npz",
+      "speaker": "38me",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the rainbow is a division of one lion it's a manic bone of all yours",
+      "guesses": [
+        "the rainbow is a division of one lion it's a manic bone of all yours",
+        "the rainbow is the division of one lion it's a manic bone of all yours",
+        "the rainbow is a division of one lie it's a manic bone of all yours",
+        "the rainbow is a division of one line it's a manic bone of all yours",
+        "the rainbow is the division of white lion it's a manic bone of all yours"
+      ],
+      "seconds": 0.57
+    },
+    {
+      "clip_path": "data/tal/crops/38me/031_xsil.npz",
+      "speaker": "38me",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "they say the shame of a long round action with a smith getting up over at two weeks apparently beyond the horizon",
+      "guesses": [
+        "they say the shame of a long round action with a smith getting up over at two weeks apparently beyond the horizon",
+        "this is the shame of a long round action with a smith getting up over at two weeks apparently beyond the horizon",
+        "they take the shame of a long round action with a smith tie up over at two weeks apparently beyond the horizon",
+        "they take the shame of a long round action with a smith getting up over at two weeks apparently beyond the horizon",
+        "they say the shame of a long round action with a smith getting up over and two weeks apparently beyond the horizon"
+      ],
+      "seconds": 0.7
+    },
+    {
+      "clip_path": "data/tal/crops/38me/032_xsil.npz",
+      "speaker": "38me",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "that race god sell that shirt buy the part of a gold in one hand",
+      "guesses": [
+        "that race god sell that shirt buy the part of a gold in one hand",
+        "that reason god sell that shirt buy the part of a gold in one hand",
+        "their race god sell that shirt buy the part of a gold in one hand",
+        "that race god sell that shirt buy the part of your own in one hand",
+        "that reason god sell that shirt buy the part of your own in one hand"
+      ],
+      "seconds": 0.48
+    },
+    {
+      "clip_path": "data/tal/crops/38me/033_xsil.npz",
+      "speaker": "38me",
+      "reference": "people look but no one ever finds it",
+      "prediction": "people look but no one ever has that",
+      "guesses": [
+        "people look but no one ever has that",
+        "people look but no one ever asked it",
+        "people look but no one ever asked him",
+        "people look no one ever has that",
+        "people look no one ever asked it"
+      ],
+      "seconds": 0.25
+    },
+    {
+      "clip_path": "data/tal/crops/38me/034_xsil.npz",
+      "speaker": "38me",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "when a man looks for something beyond his reach his friend is looking for the more of own the end of the ring more",
+      "guesses": [
+        "when a man looks for something beyond his reach his friend is looking for the more of own the end of the ring more",
+        "when a man looks for something beyond his bridge his friend is looking for the more of own the end of the ring more",
+        "when a man looks for something beyond his reach his friend is looking for the more of own the hand of the ring more",
+        "when a man looks for something beyond his reach his friend is looking for the more of own the head of the ring more",
+        "when a man looks for something beyond his breach his friend is looking for the more of own the end of the ring more"
+      ],
+      "seconds": 0.69
+    },
+    {
+      "clip_path": "data/tal/crops/38me/035_xsil.npz",
+      "speaker": "38me",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she had her dad too increasing worse earlier",
+      "guesses": [
+        "she had her dad too increasing worse earlier",
+        "she has her day too increasing worse worse all year",
+        "she has her dad two increasing words worse all year",
+        "she has her day two increasing words worse all year",
+        "she had her day two increasing words worse all year"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/38me/036_xsil.npz",
+      "speaker": "38me",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "don't ask me to give a card to write like that",
+      "guesses": [
+        "don't ask me to give a card to write like that",
+        "don't ask me to carry an arthriti like that",
+        "don't ask me to give a darts ring like that",
+        "don't ask me to give a dart right like that",
+        "don't ask me to give an r d right like that"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/38me/037_sil.npz",
+      "speaker": "38me",
+      "reference": "the kitten chased the dog down the street",
+      "prediction": "the king chase the dog down the tree",
+      "guesses": [
+        "the king chase the dog down the tree",
+        "the cage is the dog down the tree",
+        "the h is the dog down the tree",
+        "the king shall turn down the tree",
+        "the king chase the dog down the street"
+      ],
+      "seconds": 0.28
+    },
+    {
+      "clip_path": "data/tal/crops/38me/038_sil.npz",
+      "speaker": "38me",
+      "reference": "pages bound in cloth make a book",
+      "prediction": "max is mounting another big ball",
+      "guesses": [
+        "max is mounting another big ball",
+        "mash is mounting the big ball",
+        "mash is mounting on the big ball",
+        "masha's mounting the big ball",
+        "masha's mounting on the big ball"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/38me/039_sil.npz",
+      "speaker": "38me",
+      "reference": "try to trace the fine lines of the painting",
+      "prediction": "trust the trust of god lines of clemente",
+      "guesses": [
+        "trust the trust of god lines of clemente",
+        "trust the trust of god lines of clement",
+        "trust the trust of god lines of clemency",
+        "trust the trust of guidelines of clemente",
+        "trust the trust of guidelines of clemency"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/38me/040_sil.npz",
+      "speaker": "38me",
+      "reference": "women form less than half of the group",
+      "prediction": "women from less than half of the group",
+      "guesses": [
+        "women from less than half of the group",
+        "women from less than half of europe",
+        "will be from less than half of the group",
+        "women from less than half of the room",
+        "women from less than half of the groom"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/38me/041_sil.npz",
+      "speaker": "38me",
+      "reference": "the zones merge in the central part of town",
+      "prediction": "the church burns in the central power of town",
+      "guesses": [
+        "the church burns in the central power of town",
+        "the church burned to the central power of town",
+        "the church burns in the central bed of town",
+        "the church burned in the central power of town",
+        "the church burns in the central pal of town"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/38me/042_sil.npz",
+      "speaker": "38me",
+      "reference": "a gem in the rough needs work to polish",
+      "prediction": "shall be the prophet his words abolished",
+      "guesses": [
+        "shall be the prophet his words abolished",
+        "shaman the prophet is words abolished",
+        "shall make the prophet his words abolished",
+        "shall make the prophet his words abolish",
+        "shaman the prophet his words abolished"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/38me/043_sil.npz",
+      "speaker": "38me",
+      "reference": "code is used when secrets are sent",
+      "prediction": "cause those whiskey for success",
+      "guesses": [
+        "cause those whiskey for success",
+        "costco's whiskey for success",
+        "god knows the whiskey for success",
+        "costco's whiskey for ten days",
+        "god knows the reason for success"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/38me/044_sil.npz",
+      "speaker": "38me",
+      "reference": "most of the new is easy for us to hear",
+      "prediction": "most of their two reasons if you are sick",
+      "guesses": [
+        "most of their two reasons if you are sick",
+        "most of their two reasons have you all seen",
+        "most of their two reasons have you all seen it yet",
+        "most of the two reasons if you are sick",
+        "most of their two reasons have you all seen it"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/38me/045_sil.npz",
+      "speaker": "38me",
+      "reference": "he used the lathe to make brass objects",
+      "prediction": "and using that there's some memorizing objects",
+      "guesses": [
+        "and using that there's some memorizing objects",
+        "and using that there's some immoral objects",
+        "and using that there's some memorandum chains",
+        "and using that there's some immoral subjects",
+        "and you said that there's some memorizing objects"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/41me/029_xsil.npz",
+      "speaker": "41me",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "when the sun strikes the rainbow was in the air the air pressure went from the rainbow",
+      "guesses": [
+        "when the sun strikes the rainbow was in the air the air pressure went from the rainbow",
+        "when the sun tries to rainbows the air the air no pressure will form a rainbow",
+        "when the sun tries to rainbows the air the air no pressure will inform you rainbow",
+        "when the sun is drying to rainbows the air the air under pressure will inform you rainbow",
+        "when the sun is drying to rainbows the air the air under pressure will form a rainbow"
+      ],
+      "seconds": 0.6
+    },
+    {
+      "clip_path": "data/tal/crops/41me/030_xsil.npz",
+      "speaker": "41me",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "loren moe is a division of what i tend to be most of your colleagues",
+      "guesses": [
+        "loren moe is a division of what i tend to be most of your colleagues",
+        "loren moe is a division of one decent meaning most of your colleagues",
+        "loren moe is a division of one decent meaning most of your knowledge",
+        "loren moe is a division of one decent meaning most of your lines",
+        "loren moe is a division of one decent meaning most of your clients"
+      ],
+      "seconds": 0.54
+    },
+    {
+      "clip_path": "data/tal/crops/41me/031_xsil.npz",
+      "speaker": "41me",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "and then they say the job of a new radiotechnics well that's a myth but you've listened to it so by reading a myth you're rust",
+      "guesses": [
+        "and then they say the job of a new radiotechnics well that's a myth but you've listened to it so by reading a myth you're rust",
+        "and then they say the job of a new radiotechnics well that's a myth i am a novice in two weeks i'm never going to get me on the horizon",
+        "and then they say the job of a new radiotechnics well that's a myth but you've listened to it so by reading a myth you're rustle",
+        "and then they say the job of a new radiotechnics well that's a myth i am a novice in two weeks i'm never going to get married no ross",
+        "and then they say the job of a new radiotechnics well that's a myth i'm a novice in two weeks i'm never going to get me on the horizon"
+      ],
+      "seconds": 1.06
+    },
+    {
+      "clip_path": "data/tal/crops/41me/032_xsil.npz",
+      "speaker": "41me",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "they are raised not only to nation mourn dimmers of tuesday and wallace",
+      "guesses": [
+        "they are raised not only to nation mourn dimmers of tuesday and wallace",
+        "they had raised not all intonations and more dimmers of tuesday at one end",
+        "they are raised not only to nation mourn dimmers of tuesday and warnings",
+        "they had raised not all intonations and more dimmers of tuesday and wallace",
+        "they had raised not all intonations and more dimmers of tuesday and weddings"
+      ],
+      "seconds": 0.64
+    },
+    {
+      "clip_path": "data/tal/crops/41me/033_xsil.npz",
+      "speaker": "41me",
+      "reference": "people look but no one ever finds it",
+      "prediction": "i'm going to know my heart will never feel inside",
+      "guesses": [
+        "i'm going to know my heart will never feel inside",
+        "i'm going to know my daughter will never feel as though",
+        "i'm going to know my heart will never fail as yet",
+        "i'm going to go my daughter will never feel as though",
+        "i'm going to know my heart would never fail as yet"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/41me/034_xsil.npz",
+      "speaker": "41me",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "and up bad news for some hypno and it's really good as if i say it's only for the burden of note at the end of the rainbow",
+      "guesses": [
+        "and up bad news for some hypno and it's really good as if i say it's only for the burden of note at the end of the rainbow",
+        "right up bad news for some hypno and it's really good as if i say it's only for the burden of note at the end of the rainbow",
+        "and up bad news for some hypno and it's really good because if i say it's only for the burden of note at the end of the rainbow",
+        "and up bad news for some hypno and it's really good as if i say it's only given the burden of note at the end of the rainbow",
+        "and up bad news for some hypno and it's really good as if i say it's only given the burden of tone at the end of the rainbow"
+      ],
+      "seconds": 0.94
+    },
+    {
+      "clip_path": "data/tal/crops/41me/035_xsil.npz",
+      "speaker": "41me",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "and such a day don't judge you don't decreasing where you wound the whole day",
+      "guesses": [
+        "and such a day don't judge you don't decreasing where you wound the whole day",
+        "and such a day don't change you don't decreasing where you wound the whole day",
+        "and such a day as you judge you don't decreasing what you wound dear old lady",
+        "it's such a day so john you don't decreasing where you wound the whole day",
+        "it's such a day so john you don't decreasing what you will see all day"
+      ],
+      "seconds": 0.65
+    },
+    {
+      "clip_path": "data/tal/crops/41me/036_xsil.npz",
+      "speaker": "41me",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "you don't ask me to leave here so we need to recognize that",
+      "guesses": [
+        "you don't ask me to leave here so we need to recognize that",
+        "you don't ask me to leave this or we need to recognize that",
+        "you don't ask me to give it or we need to recognize that",
+        "you don't ask me to leave here so we can recognize that",
+        "you don't ask me to leave here so we need to recognise that"
+      ],
+      "seconds": 0.46
+    },
+    {
+      "clip_path": "data/tal/crops/41me/037_sil.npz",
+      "speaker": "41me",
+      "reference": "feed the white mouse some flower seeds",
+      "prediction": "via one microsoft via retail",
+      "guesses": [
+        "via one microsoft via retail",
+        "video one of the microsoft firing things",
+        "the video one of the microsoft firing things",
+        "video one of the microscope fire retina",
+        "via one microscopic resin"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/41me/038_sil.npz",
+      "speaker": "41me",
+      "reference": "the thaw came early and freed the stream",
+      "prediction": "not only am i hearing the dream",
+      "guesses": [
+        "not only am i hearing the dream",
+        "not only am i going to get rid of the dream",
+        "no i am here again for another dream",
+        "not only am i nearly every other dream",
+        "not only am i here for the dream"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/41me/039_sil.npz",
+      "speaker": "41me",
+      "reference": "he took the lead and kept it the whole distance",
+      "prediction": "is your thylacine named in the nose ish",
+      "guesses": [
+        "is your thylacine named in the nose ish",
+        "he's your thylacine named in the nose each",
+        "he's your thylacine named in the new teaching",
+        "he's your thylacine named in the new teachings",
+        "he's a new thunder and named in the new teachings"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/41me/040_sil.npz",
+      "speaker": "41me",
+      "reference": "the key you designed will fit the lock",
+      "prediction": "the key to use is when you find the clothes",
+      "guesses": [
+        "the key to use is when you find the clothes",
+        "the e q just will feed their clothes",
+        "the e q just will feed the clothes",
+        "the e q just will feed their nose",
+        "the e u just will fit in the clothes"
+      ],
+      "seconds": 0.29
+    },
+    {
+      "clip_path": "data/tal/crops/41me/041_sil.npz",
+      "speaker": "41me",
+      "reference": "plead to the council to free the poor thief",
+      "prediction": "but i don't like households of freedom or thief",
+      "guesses": [
+        "but i don't like households of freedom or thief",
+        "but i don't like households the freedom or thief",
+        "but i don't like households of freedom or thieve",
+        "but i don't like households freedom or thief",
+        "but i don't like households the freedom or the evil"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/41me/042_sil.npz",
+      "speaker": "41me",
+      "reference": "better hash is made of rare beef",
+      "prediction": "and i actually make you very meaningful",
+      "guesses": [
+        "and i actually make you very meaningful",
+        "and i actually the mango for a beef",
+        "and the angel is me you for a me",
+        "and the angel is me you for a meal",
+        "and the angel is me go for a meal"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/41me/043_sil.npz",
+      "speaker": "41me",
+      "reference": "this plank was made for walking on",
+      "prediction": "this mind was made for warning at all",
+      "guesses": [
+        "this mind was made for warning at all",
+        "this mind was made for warning her",
+        "this mind was made for warning",
+        "this mind was made for world leader",
+        "this mind was made for warning all"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/41me/044_sil.npz",
+      "speaker": "41me",
+      "reference": "the lake sparkled in the red hot sun",
+      "prediction": "that last martin in the red hot sun",
+      "guesses": [
+        "that last martin in the red hot sun",
+        "that last demand in the red hot sun",
+        "that last mark in the red hot sun",
+        "that last martin and the red hot sun",
+        "that last demand and the red hot sun"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/41me/045_sil.npz",
+      "speaker": "41me",
+      "reference": "he crawled with care along the ledge",
+      "prediction": "he rolled away the hair looked like an angel",
+      "guesses": [
+        "he rolled away the hair looked like an angel",
+        "like a rose with a hair looks like an angel",
+        "i get rolled away the air looks like nature",
+        "like it rolls away the hair looks like nature",
+        "like it rolls away the air looks like nature"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/029_xsil.npz",
+      "speaker": "48ms",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "oh well it's nice nice red rooms in there like that just a firm green room",
+      "guesses": [
+        "oh well it's nice nice red rooms in there like that just a firm green room",
+        "oh well it's nice green rooms in there like that there's a full moon",
+        "oh well it's nice nice red rooms in there like that um just a firm green room",
+        "oh well it's nice nice red rooms in there like that just a firm green broom",
+        "oh well it's nice nice red rooms in there like that just a firm green brew"
+      ],
+      "seconds": 0.63
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/030_xsil.npz",
+      "speaker": "48ms",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "red mole is a division of white light into many beautiful colors",
+      "guesses": [
+        "red mole is a division of white light into many beautiful colors",
+        "thread mole is as a vision of what it likes to need to make beautiful colors",
+        "thread mole is as a vision of what it lights into many beautiful colors",
+        "red mole is as a vision of what it likes to need to make beautiful colors",
+        "the red mole is as a vision of what it likes to need to make beautiful colors"
+      ],
+      "seconds": 0.53
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/031_xsil.npz",
+      "speaker": "48ms",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "there is no correlation but most of you are aware",
+      "guesses": [
+        "there is no correlation but most of you are aware",
+        "there is no correlation but most of you are working here",
+        "there is no correlation marked multi verse with",
+        "there is no correlation but more difficult to work on here",
+        "there is no correlation marking multi verse with"
+      ],
+      "seconds": 0.5
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/032_xsil.npz",
+      "speaker": "48ms",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "in that chamber i will talk to you about what i had to do and it's about",
+      "guesses": [
+        "in that chamber i will talk to you about what i had to do and it's about",
+        "in that chamber i want to talk to you about what i had to do and it's about community",
+        "in that chamber i will talk to you about what i had to do and it's about the youth curiosity",
+        "in that chamber i will talk to you about what i had to do and it's about commute curiosity",
+        "in that chamber i want to talk to you about what i had to do and it's about commute curiosity"
+      ],
+      "seconds": 0.81
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/033_xsil.npz",
+      "speaker": "48ms",
+      "reference": "people look but no one ever finds it",
+      "prediction": "people don't want to have a device on it",
+      "guesses": [
+        "people don't want to have a device on it",
+        "people don't really have a device on it",
+        "people who don't want to have a device on it",
+        "people in europe we don't want to have a device on it",
+        "people don't want to have a device on"
+      ],
+      "seconds": 0.35
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/034_xsil.npz",
+      "speaker": "48ms",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "ring a bell and of course for some commuters there is a device that is going from birth control to end of a rainbow",
+      "guesses": [
+        "ring a bell and of course for some commuters there is a device that is going from birth control to end of a rainbow",
+        "ring a bell and of course for some commuters there is a device that is going from birth control to end of the rainbow",
+        "ring a bell and of course for some commuters there is a device that is going from birth control to the end of the rainbow",
+        "ring a bell and of course for some commuters there is a device that is going from birth control to end of a red ball",
+        "ring a bell and of course for some commuters there is a device that is going from birth through to the end of a rainbow"
+      ],
+      "seconds": 0.78
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/035_xsil.npz",
+      "speaker": "48ms",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she has told her it's really interesting most most of the whole year",
+      "guesses": [
+        "she has told her it's really interesting most most of the whole year",
+        "and she has told her it's really interesting most most of the whole year",
+        "but she has told her it's really interesting most most of the whole year",
+        "and she has told her it's only interesting most most of the whole year",
+        "she has told her it's really interesting what's most of the whole year"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/036_xsil.npz",
+      "speaker": "48ms",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "he doesn't organize me on the air he cooked it right like this",
+      "guesses": [
+        "he doesn't organize me on the air he cooked it right like this",
+        "he doesn't organize me on any cookie railing things",
+        "but it's an organized meal carry cookie regularly",
+        "he doesn't organize me on any cookie railing days",
+        "he doesn't organize me on the air he cooked and ran like this"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/037_sil.npz",
+      "speaker": "48ms",
+      "reference": "the chap slipped into the crowd and was lost",
+      "prediction": "the jam slipped into the dry red was closed",
+      "guesses": [
+        "the jam slipped into the dry red was closed",
+        "the sham slipped into the dry red was closed",
+        "the jam slipped into the dry run was closed",
+        "the jam slipped into the drought and was closed",
+        "the jabs leaped into the drought and was closed"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/038_sil.npz",
+      "speaker": "48ms",
+      "reference": "hats are worn to tea and not to dinner",
+      "prediction": "and more than any old ear",
+      "guesses": [
+        "and more than any old ear",
+        "past or more than any old ear",
+        "past or more than any old year",
+        "ass or more than any old ear",
+        "as you're more than getting older here"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/039_sil.npz",
+      "speaker": "48ms",
+      "reference": "the ramp led up to the wide highway",
+      "prediction": "scramble them to the wind anyway",
+      "guesses": [
+        "scramble them to the wind anyway",
+        "scramble them through the wind anyway",
+        "strain millennium to the wind anyway",
+        "shrimp let him do the wind anyway",
+        "scrambling em through the wind anyway"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/040_sil.npz",
+      "speaker": "48ms",
+      "reference": "beat the dust from the rug onto the lawn",
+      "prediction": "and the list will be right on to the lord",
+      "guesses": [
+        "and the list will be right on to the lord",
+        "and listen from the radio to the lord",
+        "and the list from the radio to the lord",
+        "and this will be right on to the lord",
+        "and this from the radio to the lord"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/041_sil.npz",
+      "speaker": "48ms",
+      "reference": "say it slowly but make it ring clear",
+      "prediction": "and his hands totally let me make it real clear",
+      "guesses": [
+        "and his hands totally let me make it real clear",
+        "and he said it slowly i am in my regular letter",
+        "and he said it slowly let me make it real clear",
+        "and he said it's totally going to be made real clear",
+        "and he said it slowly i'm in my regular letter"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/042_sil.npz",
+      "speaker": "48ms",
+      "reference": "the straw nest housed five robins",
+      "prediction": "by the strongest and most effective romance",
+      "guesses": [
+        "by the strongest and most effective romance",
+        "by the strongest house of any romance",
+        "by the strongest and most effective humanist",
+        "by the strongest and most effective humanism",
+        "by the strongest house of faith in romance"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/043_sil.npz",
+      "speaker": "48ms",
+      "reference": "screen the porch with woven straw mats",
+      "prediction": "but it's created more to remove the strong males",
+      "guesses": [
+        "but it's created more to remove the strong males",
+        "but it's created more to remove the stroke bells",
+        "because you get on boards with wolverine stroke bells",
+        "but it's created more so with woven stroke bells",
+        "but it's created more so with wolverine stroke bells"
+      ],
+      "seconds": 0.47
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/044_sil.npz",
+      "speaker": "48ms",
+      "reference": "this horse will nose his way to the finish",
+      "prediction": "these holes will use this wing to finish",
+      "guesses": [
+        "these holes will use this wing to finish",
+        "these holes were used as we get to the finish",
+        "this horse will use this wing to finish",
+        "these holes will use this week to finish",
+        "these holes will use this way to finish"
+      ],
+      "seconds": 0.36
+    },
+    {
+      "clip_path": "data/tal/crops/48ms/045_sil.npz",
+      "speaker": "48ms",
+      "reference": "the dry wax protects the deep scratch",
+      "prediction": "i thought i wanted to protect the demons stretch",
+      "guesses": [
+        "i thought i wanted to protect the demons stretch",
+        "my third try was to protect the demons stretch",
+        "my third try was protect the demons stretch",
+        "my third eye rings and protects the demons stretch",
+        "my third grade rings and protects the demons stretch"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/029_xsil.npz",
+      "speaker": "61fs",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "once the lungs are entering trauma to the eye the ankle and muscle will form of limbo",
+      "guesses": [
+        "once the lungs are entering trauma to the eye the ankle and muscle will form of limbo",
+        "once the light is stretching and drops in the air the empressible form of limbo",
+        "once the light is stretching and drops in the air the embossum will form of a limbo",
+        "once the light is stretching and drops in the air the embossum form of a limbo",
+        "once the light is stretching and drops in the air the embossum form of limbo"
+      ],
+      "seconds": 0.71
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/030_xsil.npz",
+      "speaker": "61fs",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the rainbow that's an official of wind and the main beautiful earth",
+      "guesses": [
+        "the rainbow that's an official of wind and the main beautiful earth",
+        "the rainbow that's an official of wind like the main beautiful earth",
+        "the rainbow that's an official of will and to me a beautiful earth",
+        "the rainbow that's an official of wind in the main beautiful earth",
+        "the rainbow that's an official of will and the main beautiful earth"
+      ],
+      "seconds": 0.57
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/031_xsil.npz",
+      "speaker": "61fs",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "and that is like the dream of another round heart the sweet smell that i am fed into and the smell let me cook the crust",
+      "guesses": [
+        "and that is like the dream of another round heart the sweet smell that i am fed into and the smell let me cook the crust",
+        "and that is like the dream of another round hearted sweet smile that i am fed into and the spirit limit on the horizon",
+        "and that is like the dream of another round hearted sweet smile that i am fed into and the spirit limit all the thoughts",
+        "and that is like the dream of another round hearted sweet smile that i am fed into in the spirit keeping all the thoughts",
+        "and that is like the dream of another round hearted sweet smile that i am fed into and the spirit keeping all the thoughts"
+      ],
+      "seconds": 1.06
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/032_xsil.npz",
+      "speaker": "61fs",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "they are in no clear point and birth control of one eye",
+      "guesses": [
+        "they are in no clear point and birth control of one eye",
+        "they are in a critical nature at some point in the birth of the lord of one height",
+        "they are in no clear point in the birth of the lord of one height",
+        "they are in no clearance and boiling birth control of one eye",
+        "they are in critical interests at some point in the birth of the lord of one height"
+      ],
+      "seconds": 0.57
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/033_xsil.npz",
+      "speaker": "61fs",
+      "reference": "people look but no one ever finds it",
+      "prediction": "maybe look at your spiritual ever feeling again",
+      "guesses": [
+        "maybe look at your spiritual ever feeling again",
+        "maybe you will pursue whatever feeling it is",
+        "maybe you will pursue whatever a feeling it is",
+        "maybe look at your spiritual ever feeling",
+        "maybe you'll call spiritual ever feeling again"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/034_xsil.npz",
+      "speaker": "61fs",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "when a man is graven at me by trying to freeze and freeze and clear and full moon that is real",
+      "guesses": [
+        "when a man is graven at me by trying to freeze and freeze and clear and full moon that is real",
+        "when a man is graven at me by trying to freeze and freeze and clear and full moon and that is real",
+        "when a man is graven at me by trying to freeze and freeze and clearing from her fear and that fear",
+        "when a man is graven at me by trying to freeze and freeze and clear and full moon and that is freeing up earth",
+        "when a man is graven at me by trying to freeze and freeze and clearing from her throat and that is freedom"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/035_xsil.npz",
+      "speaker": "61fs",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "the shadows are also a victim's worth at all here",
+      "guesses": [
+        "the shadows are also a victim's worth at all here",
+        "chicago's also a victim's worth at all here",
+        "chicago's also a victim's wounded girl here",
+        "the shadows are also a victim's worth all year",
+        "chicago's also a victim's worth of whole year"
+      ],
+      "seconds": 0.42
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/036_xsil.npz",
+      "speaker": "61fs",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "and no one has been able to live on anything",
+      "guesses": [
+        "and no one has been able to live on anything",
+        "and no one is meant to be doing the reality thing",
+        "and no one is meant to redo any reality",
+        "and no one is meant to renew any reality",
+        "no one is meant to rejoin the reality"
+      ],
+      "seconds": 0.45
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/037_sil.npz",
+      "speaker": "61fs",
+      "reference": "those last words were a strong statement",
+      "prediction": "though it takes so much what is the strongest time",
+      "guesses": [
+        "though it takes so much what is the strongest time",
+        "i know it takes so much what is the strongest time",
+        "no it takes too much what is the strongest time",
+        "there is an answer worse than what is the strongest time",
+        "no it takes too much and what is the strongest time"
+      ],
+      "seconds": 0.39
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/038_sil.npz",
+      "speaker": "61fs",
+      "reference": "he wrote his name boldly at the top of tile sheet",
+      "prediction": "and everyone's name totally in the home of the culture",
+      "guesses": [
+        "and everyone's name totally in the home of the culture",
+        "and everyone's name totally in the home of the delusion",
+        "and everyone's name totally in the home of the little church",
+        "and everyone's name totally in the home of delusion",
+        "and everyone's name only in the home of delusion"
+      ],
+      "seconds": 0.48
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/039_sil.npz",
+      "speaker": "61fs",
+      "reference": "dill pickles are sour but taste fine",
+      "prediction": "i can help it look sour but it's fine",
+      "guesses": [
+        "i can help it look sour but it's fine",
+        "i can help it looks sour but it's fine",
+        "and the minerals sour but it's fine",
+        "i can help it look sour but it's funny",
+        "and it'll be a little sour but it's fine"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/040_sil.npz",
+      "speaker": "61fs",
+      "reference": "down that road is the way to the grain farmer",
+      "prediction": "so therefore it's the will of the environment",
+      "guesses": [
+        "so therefore it's the will of the environment",
+        "so therefore it's too weak we're in a fiber",
+        "so therefore it's too weak we're in a fibre",
+        "so therefore it's too weird we're in a fiber",
+        "so therefore it's too weak we're in a vibrant"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/041_sil.npz",
+      "speaker": "61fs",
+      "reference": "either mud or dust are found at all times",
+      "prediction": "and their mother was a few new times",
+      "guesses": [
+        "and their mother was a few new times",
+        "and their mother was of new york times",
+        "and their motto is a few new times",
+        "and their mother was a few short times",
+        "and their motto is a few short times"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/042_sil.npz",
+      "speaker": "61fs",
+      "reference": "the best method is to fix it in place with clips",
+      "prediction": "the amazement that is facing me to within him",
+      "guesses": [
+        "the amazement that is facing me to within him",
+        "he makes my thinnest face in me to do with him",
+        "the amazement that is facing me to within them",
+        "the amazement that is facing me toward them",
+        "the amazement that needs facing and begin to within him"
+      ],
+      "seconds": 0.5
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/043_sil.npz",
+      "speaker": "61fs",
+      "reference": "if you mumble your speech will be lost",
+      "prediction": "and have your mum encouraged me to remain good",
+      "guesses": [
+        "and have your mum encouraged me to remain good",
+        "and have your mum encouraged me to remain current",
+        "and have your mum encourage me to remain good",
+        "and have your mum encourage me to remain current",
+        "and have your mum encouraged me to do with my daughter"
+      ],
+      "seconds": 0.33
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/044_sil.npz",
+      "speaker": "61fs",
+      "reference": "at night the alarm roused him from a deep sleep",
+      "prediction": "and the alarm rose from attempting to come",
+      "guesses": [
+        "and the alarm rose from attempting to come",
+        "and the alarm flows from it comes to him",
+        "and the alarm rose from attempting to em",
+        "and the alarm flows from an attempt to come",
+        "and the alarm rose from unlimited hymn"
+      ],
+      "seconds": 0.44
+    },
+    {
+      "clip_path": "data/tal/crops/61fs/045_sil.npz",
+      "speaker": "61fs",
+      "reference": "read just what the meter says",
+      "prediction": "a great gentleman with good taste",
+      "guesses": [
+        "a great gentleman with good taste",
+        "a real gentleman with good taste",
+        "a real gentle with one of those days",
+        "a real gentle one with your sight",
+        "a real gentle with one of those things"
+      ],
+      "seconds": 0.4
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/029_xsil.npz",
+      "speaker": "75fe",
+      "reference": "when sunlight strikes raindrops in the air they act like a prism and form a rainbow",
+      "prediction": "wednesday night three three from me thinking that i was simply forming a rainbow",
+      "guesses": [
+        "wednesday night three three from me thinking that i was simply forming a rainbow",
+        "wednesday night three straight from me thinking that i was simply forming a rainbow",
+        "wednesday night three three from me thinking that brisson might form a green bow",
+        "wednesday night three straight from me thinking that brisson might form a green bow",
+        "wednesday night three three from me thinking that brisson may form a green bow"
+      ],
+      "seconds": 0.61
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/030_xsil.npz",
+      "speaker": "75fe",
+      "reference": "the rainbow is a division of white light into many beautiful colors",
+      "prediction": "the fibrow is not the vision of what can you make beautiful colors",
+      "guesses": [
+        "the fibrow is not the vision of what can you make beautiful colors",
+        "the fibrow is not a vision of what can you make beautiful colors",
+        "the fibroids are the vision of what they need to make beautiful colors",
+        "the fibrow is not the vision of what they need to make beautiful colors",
+        "the fibrow is not a vision of what they need to make beautiful colors"
+      ],
+      "seconds": 0.5
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/031_xsil.npz",
+      "speaker": "75fe",
+      "reference": "these take the shape of a long round arch with its path high above and its two ends apparently beyond the horizon",
+      "prediction": "in this death sham have a long round eyes with his mother and my face swelled smearing him on the horizon",
+      "guesses": [
+        "in this death sham have a long round eyes with his mother and my face swelled smearing him on the horizon",
+        "in this death sham have a long round eyes with his mother and my face swelled smeared him on the horizon",
+        "in this death sham have a long round eyes with his mother and my face swelled smothering him on the horizon",
+        "in this death sham have a long round eyes with his mother and my face swelled smearing him on the low rise",
+        "in this death sham have a long round eyes with his mother and my face swelled smugly in me on the low rise"
+      ],
+      "seconds": 0.87
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/032_xsil.npz",
+      "speaker": "75fe",
+      "reference": "there is according to legend a boiling pot of gold at one end",
+      "prediction": "thanks according to religious putting a book of glory in one hand",
+      "guesses": [
+        "thanks according to religious putting a book of glory in one hand",
+        "thanks according to religious putting a book of glory and winning",
+        "thanks according to religious putting a book of glory and weight",
+        "and thanks according to religious putting a book of glory in one hand",
+        "thanks according to religious putting a book of lord and wicked"
+      ],
+      "seconds": 0.52
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/033_xsil.npz",
+      "speaker": "75fe",
+      "reference": "people look but no one ever finds it",
+      "prediction": "make more clear my heart we love your volunteer",
+      "guesses": [
+        "make more clear my heart we love your volunteer",
+        "make more clear my heart we love you volunteer",
+        "make more clear my heart we love your fantasy",
+        "make more clear my no one left advancing",
+        "make more clear my no one left advising"
+      ],
+      "seconds": 0.34
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/034_xsil.npz",
+      "speaker": "75fe",
+      "reference": "when a man looks for something beyond his reach his friends say he is looking for the pot of gold at the end of the rainbow",
+      "prediction": "when a man looked for them they merely agreed to tell his friend that he is looking for them on a froze and that a floating boat",
+      "guesses": [
+        "when a man looked for them they merely agreed to tell his friend that he is looking for them on a froze and that a floating boat",
+        "when a man looked for them they merely agreed to tell his friend that he is looking for them on a froze and then floating",
+        "when a man looked for them they merely agreed to tell his friend that he is looking for their blood flowed and that a floating bone",
+        "when a man looked for them they merely agreed to tell his friend that he is looking for them on a froze and that a floating bone",
+        "when a man looked for them they merely agreed to tell his friend that he is looking for them on a froze and then floating boat"
+      ],
+      "seconds": 0.85
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/035_xsil.npz",
+      "speaker": "75fe",
+      "reference": "she had your dark suit in greasy wash water all year",
+      "prediction": "she had all tires only treated which was a cool thing",
+      "guesses": [
+        "she had all tires only treated which was a cool thing",
+        "she had her own dinosaur and treated which was a cool thing",
+        "she had her whole heart and soul interested which was a cool thing",
+        "she had her own dinosaurs only treated which was a cool thing",
+        "she had no tires only treated which was a cool thing"
+      ],
+      "seconds": 0.37
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/036_xsil.npz",
+      "speaker": "75fe",
+      "reference": "don't ask me to carry an oily rag like that",
+      "prediction": "don't ask me to live again quickly right like that",
+      "guesses": [
+        "don't ask me to live again quickly right like that",
+        "no husband will live again quickly right like that",
+        "don't ask me to leave again quickly right like that",
+        "don't ask me to live again quickly rather like that",
+        "so he asked me to leave again quickly right like that"
+      ],
+      "seconds": 0.42
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/037_sil.npz",
+      "speaker": "75fe",
+      "reference": "the first part of the plan needs changing",
+      "prediction": "the advancement of the mind is changing",
+      "guesses": [
+        "the advancement of the mind is changing",
+        "their advancement of the mind is changing",
+        "the advanced part of the mind is changing",
+        "the advancement of the mile is changing",
+        "and the advancement of the mind is changing"
+      ],
+      "seconds": 0.29
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/038_sil.npz",
+      "speaker": "75fe",
+      "reference": "the good book informs of what we ought to know",
+      "prediction": "there are no more confirmed words we hold too close",
+      "guesses": [
+        "there are no more confirmed words we hold too close",
+        "there are no more confirmed words we hold to close",
+        "there are no more confirmed words we hold true close",
+        "there are no more confirmed words we hold true clothes",
+        "there are no morning rooms where the wind holds too close"
+      ],
+      "seconds": 0.46
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/039_sil.npz",
+      "speaker": "75fe",
+      "reference": "the mail comes in three batches per day",
+      "prediction": "mango comes in three matches by year",
+      "guesses": [
+        "mango comes in three matches by year",
+        "mellow comes in three matches per day",
+        "mellow comes in three matches by then",
+        "mellow comes in three matches behind here",
+        "mellow comes in three matches per year"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/040_sil.npz",
+      "speaker": "75fe",
+      "reference": "you cannot brew tea in a cold pot",
+      "prediction": "the low cattle mood in the low parts",
+      "guesses": [
+        "the low cattle mood in the low parts",
+        "the low cattle mood in the low part",
+        "a low cattle mood in a low part",
+        "in the low cattle mood in the low parts",
+        "the low cattle mood in the local box"
+      ],
+      "seconds": 0.3
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/041_sil.npz",
+      "speaker": "75fe",
+      "reference": "dots of light betrayed the black cat",
+      "prediction": "i looked over at him during the black cat",
+      "guesses": [
+        "i looked over at him during the black cat",
+        "like a lot of light pouring in the black cat",
+        "and i looked over at him during the black cat",
+        "it looks over like more in the black cat",
+        "i looked over and i poured in the black cat"
+      ],
+      "seconds": 0.29
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/042_sil.npz",
+      "speaker": "75fe",
+      "reference": "put the chart on the mantel and tack it down",
+      "prediction": "birth uncharted truth on my soul and dying is how",
+      "guesses": [
+        "birth uncharted truth on my soul and dying is how",
+        "birth uncharted truth and mastery and dying is how",
+        "birth uncharted truth on my soul and dying is now",
+        "birth uncharted truth on my soul and dying is hell",
+        "both uncharted truth and my soul and lie in a town"
+      ],
+      "seconds": 0.41
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/043_sil.npz",
+      "speaker": "75fe",
+      "reference": "the night shift men rate extra pay",
+      "prediction": "i think i shift from being a really dangerous man",
+      "guesses": [
+        "i think i shift from being a really dangerous man",
+        "i think i shift from being really dangerous man",
+        "and then i shift from being a really dangerous man",
+        "i think i achieved a man really dangerous man",
+        "and then i shift from being really dangerous man"
+      ],
+      "seconds": 0.31
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/044_sil.npz",
+      "speaker": "75fe",
+      "reference": "the red paper brightened the dim stage",
+      "prediction": "third friend may be present in this stage",
+      "guesses": [
+        "third friend may be present in this stage",
+        "their friend may be present in this stage",
+        "third friend may be present in that stage",
+        "their friend may be present in that stage",
+        "third friend may be present in the same stage"
+      ],
+      "seconds": 0.32
+    },
+    {
+      "clip_path": "data/tal/crops/75fe/045_sil.npz",
+      "speaker": "75fe",
+      "reference": "see the player scoot to third base",
+      "prediction": "say thumbnail too thumbnail",
+      "guesses": [
+        "say thumbnail too thumbnail",
+        "say thumbnail to the thumbnail",
+        "say thumbnail too thumbnails",
+        "say the humble truth to the humble",
+        "say the humble truth to the humbleness"
+      ],
+      "seconds": 0.33
+    }
+  ]
+}
