@@ -31,6 +31,25 @@ environment with the packages in `requirements.txt` into `.venv/`. Each download
 Output is uppercase with no punctuation. Use one speaker facing the camera, with the whole face
 in frame. Clips of 2 to 20 seconds work best, because the whole video is decoded as one sentence.
 
+To measure word error rate over a set of labelled clips:
+
+```
+.venv/bin/python -m src.evaluate MANIFEST.csv --split test --out results/NAME.json
+```
+
+The manifest is a CSV with the columns `clip_path, text, speaker, session, mode, split`. Case,
+punctuation and British or American spelling do not count as errors.
+
+To record your own test clips, hold right Option while you mouth each sentence shown:
+
+```
+.venv/bin/python -m src.record --speaker NAME
+```
+
+On macOS, allow your terminal under Camera and Input Monitoring in System Settings > Privacy &
+Security, then reopen it. Clips go to `data/mine/`, which git ignores. Running it again carries on
+where you stopped.
+
 ## How it works
 
 - Frames are resampled to 25 fps, the rate the model was trained on.
@@ -41,7 +60,23 @@ in frame. Clips of 2 to 20 seconds work best, because the whole video is decoded
 
 ## Results
 
-To be filled in.
+Word error rate (WER) is wrong, missing and extra words divided by the words actually said. Lower
+is better.
+
+| Model | Test set | WER |
+| --- | --- | --- |
+| Auto-AVSR, pretrained | TaL80 silent, 11 unseen speakers, 187 clips | 84.1% |
+
+Source: `results/baseline_tal_test.json`, which holds every reference and prediction.
+
+TaL80 films only the mouth, from a camera fixed to a headset, so clips are scaled to a fixed size
+instead of being aligned to the face. That size was chosen on 10 separate dev speakers. The
+download command is at the top of `src/datasets/tal.py`. To reproduce the number:
+
+```
+.venv/bin/python -m src.datasets.tal
+.venv/bin/python -m src.evaluate data/tal/manifest.csv --mode silent --device mps --out results/baseline_tal_test.json
+```
 
 ## Credits
 
@@ -52,3 +87,5 @@ To be filled in.
   licence, which includes parts of [ESPnet](https://github.com/espnet/espnet).
 - Pinned versions, model URLs and checksums: [opensilence](https://github.com/efekurucay/opensilence).
 - Face tracking: [MediaPipe](https://github.com/google-ai-edge/mediapipe) by Google.
+- Silent speech data: [TaL corpus](https://ultrasuite.github.io/data/tal_corpus/) by Ribeiro et al.,
+  University of Edinburgh, CC BY-NC 4.0.
